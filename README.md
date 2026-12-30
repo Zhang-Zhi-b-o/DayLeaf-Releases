@@ -1,6 +1,8 @@
-# 日叶计划 2.0
+# 日叶计划 2.0.1
 
-轻量的安卓日程应用。请从 [最新版本](https://github.com/Zhang-Zhi-b-o/DayLeaf-Releases/releases/latest) 的 Assets 中下载 DayLeaf-2.0.apk。已安装 1.0 的用户请直接覆盖安装，卸载会清除本地数据。
+本次修复了 GitHub 匿名版本接口限流时无法自动判断新版本的问题，增加公开发布页备用检查。
+
+轻量的安卓日程应用。请从 [最新版本](https://github.com/Zhang-Zhi-b-o/DayLeaf-Releases/releases/latest) 的 Assets 中下载 DayLeaf-2.0.1.apk。已安装 1.0 的用户请直接覆盖安装，卸载会清除本地数据。
 
 - 今天、日历、计划、回顾四个页面，支持时段分组、三件重点、倒计时与重复计划。
 - 长期目标、收集箱、心情记录、七天统计和月度完成情况。
@@ -8,6 +10,6 @@
 - 桌面小组件可以勾选前三件计划。支持深色外观、快捷添加和本地 JSON 备份。
 - 在设置中点“检查更新”，通过 GitHub 查询版本，确认后用浏览器下载并手动安装。计划与回顾不上传。备份是明文文件，请妥善保管。
 
-APK SHA-256 `80676ee6f9e529e8e28525c2aecf6abbae1bb204b731ed6e030cd240bbab4c2c`
+APK SHA-256 `a4d806d4d00dea76478965597ab3ccaf917c5d5122ecc06ef3776825f22b80b3`
 
 已完成构建与签名检查，尚未进行实体手机测试。
